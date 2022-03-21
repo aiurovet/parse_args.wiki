@@ -1,5 +1,3 @@
-# parse_args
-
 A getopts-like Dart package to parse command-line options simple way and in a portable style (bash/find/java/PowerShell).
 
 Copyright (c) 2022, Alexander Iurovetski
